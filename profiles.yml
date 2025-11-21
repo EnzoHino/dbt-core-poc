@@ -1,0 +1,12 @@
+dbt_core_poc:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: postgres
+      password: "1234"
+      port: 5432
+      dbname: poc-dbt-core
+      schema: public
+      threads: 4
